@@ -1,4 +1,4 @@
-# Moodle Exam Guard 2.0
+# Exam CBT Guard 2.0
 
 Free, ad-free Android examination browser companion for Moodle. Kotlin + Jetpack Compose + Android WebView.
 
